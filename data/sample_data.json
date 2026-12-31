@@ -1,0 +1,77 @@
+{
+  "editores": [
+    {"_id": 1, "nombre": "Santillana", "direccion": {"ciudad": "Madrid", "pais": "España"}},
+    {"_id": 2, "nombre": "Planeta", "direccion": {"ciudad": "Barcelona", "pais": "España"}},
+    {"_id": 3, "nombre": "Seix Barral", "direccion": {"ciudad": "Barcelona", "pais": "España"}},
+    {"_id": 4, "nombre": "Sudamericana", "direccion": {"ciudad": "Buenos Aires", "pais": "Argentina"}},
+    {"_id": 5, "nombre": "Plaza & Janés", "direccion": {"ciudad": "Barcelona", "pais": "España"}}
+  ],
+  "libros": [
+    {
+      "_id": "ejemplo-1",
+      "titulo": "La fiesta del Chivo",
+      "autor": "Mario Vargas Llosa",
+      "anio": 2000,
+      "categorias": ["novela", "historia"],
+      "stock": 4,
+      "editor_id": 1,
+      "editor": {"nombre": "Santillana", "sello": "Alfaguara", "direccion": {"ciudad": "Madrid", "pais": "España"}},
+      "reseñas": [{"usuario": "juan", "puntos": 5}, {"usuario": "ana", "puntos": 4}]
+    },
+    {
+      "_id": "ejemplo-2",
+      "titulo": "El capitán Alatriste",
+      "autor": "Arturo Pérez-Reverte",
+      "anio": 1996,
+      "categorias": ["novela", "historia", "aventura"],
+      "stock": 3,
+      "editor_id": 1,
+      "editor": {"nombre": "Santillana", "sello": "Alfaguara", "direccion": {"ciudad": "Madrid", "pais": "España"}},
+      "reseñas": [{"usuario": "luis", "puntos": 4}]
+    },
+    {
+      "_id": "ejemplo-3",
+      "titulo": "La sombra del viento",
+      "autor": "Carlos Ruiz Zafón",
+      "anio": 2001,
+      "categorias": ["novela", "misterio"],
+      "stock": 5,
+      "editor_id": 2,
+      "editor": {"nombre": "Planeta", "direccion": {"ciudad": "Barcelona", "pais": "España"}},
+      "reseñas": [{"usuario": "juan", "puntos": 3}, {"usuario": "lucia", "puntos": 5}]
+    },
+    {
+      "_id": "ejemplo-4",
+      "titulo": "Conversación en La Catedral",
+      "autor": "Mario Vargas Llosa",
+      "anio": 1969,
+      "categorias": ["novela", "política"],
+      "stock": 0,
+      "editor_id": 3,
+      "editor": {"nombre": "Seix Barral", "direccion": {"ciudad": "Barcelona", "pais": "España"}},
+      "reseñas": [{"usuario": "juan", "puntos": 4}]
+    },
+    {
+      "_id": "ejemplo-5",
+      "titulo": "Rayuela",
+      "autor": "Julio Cortázar",
+      "anio": 1963,
+      "categorias": ["novela"],
+      "stock": 2,
+      "editor_id": 4,
+      "editor": {"nombre": "Sudamericana", "direccion": {"ciudad": "Buenos Aires", "pais": "Argentina"}},
+      "reseñas": [{"usuario": "ana", "puntos": 5}]
+    },
+    {
+      "_id": "ejemplo-6",
+      "titulo": "La casa de los espíritus",
+      "autor": "Isabel Allende",
+      "anio": 1982,
+      "categorias": ["novela", "realismo mágico"],
+      "stock": 3,
+      "editor_id": 5,
+      "editor": {"nombre": "Plaza & Janés", "direccion": {"ciudad": "Barcelona", "pais": "España"}},
+      "reseñas": []
+    }
+  ]
+}
